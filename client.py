@@ -3,7 +3,7 @@
 import sqlite3, argparse, os
 from math import floor
 
-SERVER_IP = "24.132.48.195"
+SERVER_IP = ""
 SERVER_PORT = "51821"
 
 

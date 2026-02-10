@@ -52,7 +52,7 @@ def conf_file(ip, privatekey, ranges):
         client_conf = (f"[Interface]\n"
                        f"PrivateKey = {privatekey}\n"
                        f"Address = {ip}\n"
-                       f"DNS = 10.8.0.l\n"
+                       f"DNS = 10.8.0.1\n"
                        f"\n"
                        f"[Peer]\n"
                        f"PublicKey = {publickey}\n"
@@ -120,3 +120,4 @@ if __name__ == "__main__":
         refresh_wireguard()
     else:
         parser.print_help()
+
